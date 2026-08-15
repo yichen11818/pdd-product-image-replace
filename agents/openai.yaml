@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDD Product Image Replace"
+  short_description: "Batch product replacements with reference images."
+  default_prompt: "Create a four-view product reference, tailor prompts to my template pack, and batch-render a branded-free image set."
